@@ -1,12 +1,4 @@
-# Dependencies
-node_modules/
-
-# Environment variables
+uploads/photos/*
+!uploads/photos/.gitkeep
+!uploads/photos/sample-*.jpg
 .env
-
-# Build output
-dist/
-
-# OS files
-
-# Editor
